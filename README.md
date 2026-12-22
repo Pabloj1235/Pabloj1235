@@ -1,6 +1,6 @@
 ﻿### Hi, I'm Pablo Jiménez
 
-7th-semester Software Engineering student (9-semester program) at **Universidad de Las Américas (UDLA)** (expected graduation: January 2028), focused on backend engineering, object-oriented design, data structures, and containerized integrations.
+5th-semester Software Engineering student (9-semester program) at **Universidad de Las Américas (UDLA)** (expected graduation: July 2029), focused on backend engineering, object-oriented design, data structures, and containerized integrations.
 
 I have been coding since I was **15 years old**, graduating from high school with a specialization in **Computer Science** focused on **programming, web design, and databases**.
 
