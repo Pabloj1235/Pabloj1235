@@ -14,8 +14,13 @@ I have been coding since I was **15 years old**, graduating from high school wit
 - **Operations & Inventory Management** — Structured process and stock tracking logic.
 - **Mobile Social Media Usage Analysis in R** — Data exploration, statistical analysis, and visualizations.
 
+#### Achievements & Awards
+- **1st Place (University Programming Competition)** — Winner of an internal programming contest at Universidad de Las Américas (UDLA).
+- **2× Winner (High School Programming Competitions)** — Won two internal programming contests during high school.
+
 #### Certifications & Courses
 - **AWS** — Cloud & infrastructure training courses
+- **Microsoft** — Technology, cloud, and productivity training courses
 - **Coursera** — Completed technology and software development courses
 
 #### Contact
