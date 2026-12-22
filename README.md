@@ -1,9 +1,11 @@
 ﻿### Hi, I'm Pablo Jiménez
 
-Software Engineering candidate at **Universidad de Las Américas (UDLA)** (expected graduation: January 2028), focused on backend engineering, object-oriented design, data structures, and containerized integrations.
+5th-semester Software Engineering student (9-semester program) at **Universidad de Las Américas (UDLA)** (expected graduation: January 2028), focused on backend engineering, object-oriented design, data structures, and containerized integrations.
 
-- **Technical Focus:** Java 21, Maven, PHP 8.2, Docker, Redis, SQL, Git/GitHub, Linux administration
-- **Practical Background:** IT & Software Support, Restaurant Operations Administration, and Software Engineering coursework
+I have been coding since I was **15 years old**, graduating from high school with a specialization in **Computer Science** focused on **programming, web design, and databases**.
+
+- **Technical Focus:** Java 21, Maven, PHP 8.2, Docker, Redis, SQL, Web Design, Databases, Git/GitHub, Linux administration
+- **Practical Background:** High school specialization in Computer Science (Programming, Web Design & Databases), IT & Software Support, Restaurant Operations Administration, and Software Engineering coursework
 
 #### Featured Projects
 - [**ledger-core-service**](https://github.com/Pabloj1235/ledger-core-service) — Core double-entry ledger service built with Java 21 and Maven.
