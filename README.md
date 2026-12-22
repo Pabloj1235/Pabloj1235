@@ -1,10 +1,10 @@
 ﻿### Hi, I'm Pablo Jiménez
 
-5th-semester Software Engineering student (9-semester program) at **Universidad de Las Américas (UDLA)** (expected graduation: January 2028), focused on backend engineering, object-oriented design, data structures, and containerized integrations.
+7th-semester Software Engineering student (9-semester program) at **Universidad de Las Américas (UDLA)** (expected graduation: January 2028), focused on backend engineering, object-oriented design, data structures, and containerized integrations.
 
 I have been coding since I was **15 years old**, graduating from high school with a specialization in **Computer Science** focused on **programming, web design, and databases**.
 
-- **Technical Focus:** Java 21, Maven, PHP 8.2, Docker, Redis, SQL, Web Design, Databases, Git/GitHub, Linux administration
+- **Technical Focus:** Java 21, Maven, PHP 8.2, Docker, Redis, SQL, AWS, Web Design, Databases, Git/GitHub, Linux administration
 - **Practical Background:** High school specialization in Computer Science (Programming, Web Design & Databases), IT & Software Support, Restaurant Operations Administration, and Software Engineering coursework
 
 #### Featured Projects
@@ -13,6 +13,10 @@ I have been coding since I was **15 years old**, graduating from high school wit
 - **CPU Scheduling & Data Structures in Java** — Implementations and simulations (FIFO, SJF, Priority, Round Robin, queues).
 - **Operations & Inventory Management** — Structured process and stock tracking logic.
 - **Mobile Social Media Usage Analysis in R** — Data exploration, statistical analysis, and visualizations.
+
+#### Certifications & Courses
+- **AWS** — Cloud & infrastructure training courses
+- **Coursera** — Completed technology and software development courses
 
 #### Contact
 - jissac1235@gmail.com | pablo.jimenez.vargas@udla.edu.ec
